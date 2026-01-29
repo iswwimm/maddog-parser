@@ -1,0 +1,28 @@
+project_name: "Maddog Parser"
+version: "1.0.0"
+debug: true
+
+database:
+  host: "db"
+  port: 3306
+  user: "root"
+  password: ""
+  name: "maddog_db"
+  pool_size: 10
+
+scraper:
+  base_url: "https://maddog.pl"
+  flaresolverr_url: "http://localhost:8191/v1"
+  timeout: 60000
+  max_retries: 3
+  delay_min: 1.5
+  delay_max: 4.0
+  concurrency: 5
+  headers:
+    User-Agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    Accept-Language: "pl-PL,pl;q=0.9,en-US;q=0.8,en;q=0.7"
+
+api:
+  host: "0.0.0.0"
+  port: 8000
+  secret_token: ""
